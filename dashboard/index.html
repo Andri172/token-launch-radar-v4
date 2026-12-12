@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Token Radar v4 — 758 accounted, 198 ranked</title>
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="brand">
+    <div class="logo" aria-hidden="true"><span></span></div>
+    <div>
+      <h1>TOKEN RADAR <em>v4</em></h1>
+      <p>Pre-token protocols ranked by fitted implied value &times; held-out-tested token odds</p>
+    </div>
+  </div>
+  <div class="snap" id="snap"></div>
+</header>
+
+<section class="integrity" id="integrity" aria-label="Accounting"></section>
+
+<section class="modelstrip" id="modelstrip" aria-label="Value model"></section>
+<main id="view"></main>
+<footer>
+  <span>Implied value is this radar's own claim, not a price prediction and not a promise a token launches.</span>
+  <span>Farm maths states its assumptions on every row: 5% of implied value to farmers, gas per chain as shown, 8-week activity window.</span>
+</footer>
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
